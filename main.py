@@ -12,7 +12,7 @@ def start_message(message):
 def message_reply(message):
     list = ["анекдот 1", "анекдот 2", "анекдот 3", "анекдот 4", "анекдот 5"]
     if message.text=="анекдот":
-        bot.send_message(message.chat.id, random.choice(list))
+        bot.send_message(message.chat.id, list[random.randint(0,len(list)-1)])
 
 
 
